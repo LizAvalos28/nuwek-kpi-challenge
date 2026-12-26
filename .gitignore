@@ -4,3 +4,5 @@ _pycache_/
 .env
 .db
 data/*.csv
+
+database/
